@@ -1,4 +1,4 @@
-The barium-133 experiment at UCLA is a joint project with professors [Eric Hudson](https://hudsongroup.physics.ucla.edu/) and [Wes Campbell](https://campbellgroup.physics.ucla.edu/), with the goal of utilizing barium-133 as a trapped-ion qubit. This wiki is intended to be a resource guide for group members or anybody interested in the experimental control hardware and software we use. For those interested in the experimental details, visit the group home pages via the above links.
+The barium-133 experiment at UCLA is a joint project with professors [Eric Hudson](https://hudsongroup.physics.ucla.edu/) and [Wes Campbell](https://campbellgroup.physics.ucla.edu/), with the goal of utilizing barium-133 as a trapped-ion qubit. This wiki is intended to be a resource guide for group members or anybody interested in the experimental control software we use. For those interested in the experimental details, visit the group home pages via the above links.
 
 ### LabRAD
 
