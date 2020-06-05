@@ -1,1 +1,1 @@
-The first thing to decide is whether or not you'd like to run a LabRAD manager on your machine. 
+The first thing to decide is whether or not you'd like (or need) to run a LabRAD manager on your machine. 
