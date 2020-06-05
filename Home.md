@@ -4,6 +4,6 @@ Welcome to the barium wiki!The barium-133 experiment at UCLA is a joint project 
 
 Currently we use LabRAD for the experimental control software. Much of the information found on this wiki has been copied from the official [LabRAD wiki](https://github.com/labrad/labrad/wiki), or other useful [resources](https://github.com/Hambush/hambush/wiki). We hope to consolidate the information necessary to both install and use LabRad with minimal effort.
 
-### Artiq
+### ARTIQ
 
-An effort to build a second generation ion trap is underway. We plan to incorporate [Artiq](https://m-labs.hk/experiment-control/artiq/) experimental control hardware and software with existing LabRAD control. As that effort develops more information will be placed on this wiki.  
+An effort to build a second generation ion trap is underway. We plan to incorporate [ARTIQ](https://m-labs.hk/experiment-control/artiq/) experimental control hardware and software with existing LabRAD control. As that effort develops more information will be placed on this wiki.  
