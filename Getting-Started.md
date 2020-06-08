@@ -8,6 +8,23 @@ This guide explains how to install the LabRad Manager on a Windows 10 operating 
 
 Next you'll need to [download](https://www.java.com/en/download/manual.jsp) and install Java 8 (64-bit). After installation you MUST restart your computer. 
 
+Next, try to run the LabRad Manager in a Windows Command Prompt. Why? If something doesn't work the error will print in the command prompt window. The easiest way to do this is by first navigating to the "bin" folder located in the "scalbrad-0.8.3" folder. In the location bar, type "cmd" and press the "Enter" key. A new Command Prompt window should open. Type the name of the executable file "labrad.bat" in the window and press enter. If things work, then about a dozen lines of code print out, and somewhere you should see "now accepting labrad connections" in the last few lines. 
+
+If the "JAVA_HOME" environment variable could not be set correctly, you will get the following error:
+
+```
+'C:\Program' is not recognized as an internal or external command,
+operable program or batch file.
+```
+To fix the error, create a new SYSTEM environment variable called "JAVA_HOME", and set the value to the installation folder:
+
+```
+C:\Program Files (x86)\Java\jre1.8.0_251
+```
+
+You must open a new Command Prompt for the variables to take effect. Try to run the "labrad.bat" command again to verify the problem has been fixed. If you are still experiencing trouble, please contact someone in the barium lab. 
+
+
 
 ## pylabrad
 
