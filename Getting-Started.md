@@ -42,7 +42,7 @@ Now open your < 80.0 version Chrome browser and enter the above address. You sho
 
 ![](https://github.com/barium-project/github_wiki/blob/master/1st_browser_connect.PNG)
 
-A username and password are optional, and typically we set all computers to
+
 
 ## pylabrad
 
