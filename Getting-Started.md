@@ -1,6 +1,6 @@
 ## LabRAD Manager
 
-The LabRAD Manager facilitates communication between servers (typically a wrapper for some device) and clients (typically a GUI or experimental script). Only one LabRAD Manager needs to run per experiment, but multiple managers can be run on multiple computers if desired (clients can choose which manager to register with on startup). When a server file is executed, it registers with the manager, allowing the manager access to all of the functions it contains. Clients, also register with the manager, giving them access to all server functions (on all running servers) that are registered. If you already have a lab with a running manager, you only need to install the Python API, pylabrad, allowing you to use Python to communicate with the manager. If that is the case proceed to the [pylabrad](#pylabrad) section.
+The LabRAD Manager facilitates communication between servers (typically a wrapper for some device) and clients (typically a GUI or experimental script). Only one LabRAD Manager needs to run per experiment, but multiple managers can be run on multiple computers if desired (clients can choose which manager to register with on startup). When a server file is executed, it registers with the manager, allowing the manager access to all of the functions it contains. Clients, also register with the manager, giving them access to all server functions (on all running servers) that are registered. If you already have a lab with a running manager you want to communicate with, you only need to install the Python API, pylabrad, allowing you to use Python to communicate with the manager. If that is the case proceed to the [pylabrad](#pylabrad) section. If you'd like to install a manager, see below.
 
 ### LabRAD Manager installation
 
@@ -40,8 +40,9 @@ now serving at http://localhost:7667
 
 Now open your < 80.0 version Chrome browser and enter the above address. You should see a log in screen:
 
+![](https://github.com/barium-project/github_wiki/blob/master/1st_browser_connect.PNG)
 
-
+Using a username and password is optional,
 
 ## pylabrad
 
