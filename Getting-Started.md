@@ -70,7 +70,7 @@ Now open your < 80.0 version Chrome browser and enter the above address. You sho
 
 ![](https://github.com/barium-project/github_wiki/blob/master/1st_browser_connect.PNG)
 
-
+If you set a password using the environment variable enter it, and leave the username blank. You have to click on "login with password" to actually login. If you didn't set a password leave both fields blank and click the "login with password". You should now have access to the web interface. 
 
 ## pylabrad
 
