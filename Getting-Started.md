@@ -80,3 +80,4 @@ Instructions for some other operating systems may be found [here](https://github
 
 1. pyvisa
 2. pyserial
+3. pyqt4
