@@ -76,3 +76,7 @@ If you set a password using the environment variable enter it, and leave the use
 
 Instructions for some other operating systems may be found [here](https://github.com/Hambush/hambush/wiki/Installation-instructions), but the information may be out of date.
 
+### Python Dependencies
+
+1. pyvisa
+2. pyserial
