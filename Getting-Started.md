@@ -74,7 +74,7 @@ If you set a password using the environment variable enter it, and leave the use
 
 ## pylabrad
 
-Next it is necessary to install the pylabrad module, copy the file titled Labrad from the [github](https://github.com/zjwall/Barium2) and paste it into the site-packages repository of the python install. Typically this can be found in C:\Users\barium133\AppData\Local\Programs\Python\Python39\Lib\site-packages.
+First download and install the most recent version of [python](https://www.python.org/). Next it is necessary to install the pylabrad module, copy the file titled Labrad from the [github](https://github.com/zjwall/Barium2) and paste it into the site-packages repository of the python install. Typically this can be found in C:\Users\barium133\AppData\Local\Programs\Python\Python39\Lib\site-packages.
 
 You will also need to install the necessary python dependencies:
 1. numpy
@@ -82,3 +82,5 @@ You will also need to install the necessary python dependencies:
 3. Requests
 4. pyQt5
 5. Twisted
+
+Once this is complete open a command prompt with ipython, and run import labrad. It should compile without errors. Then in a new command prompt run py -m labrad.node. This will start the labrad node from here you can begin running labrad servers and clients. 
