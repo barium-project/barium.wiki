@@ -74,12 +74,11 @@ If you set a password using the environment variable enter it, and leave the use
 
 ## pylabrad
 
-Instructions for some other operating systems may be found [here](https://github.com/Hambush/hambush/wiki/Installation-instructions), but the information may be out of date.
+Next it is necessary to install the pylabrad module, copy the file titled Labrad from the [github](https://github.com/zjwall/Barium2) and paste it into the site-packages repository of the python install. Typically this can be found in C:\Users\barium133\AppData\Local\Programs\Python\Python39\Lib\site-packages.
 
-### Python Dependencies
-
-1. pyvisa
-2. pyserial
-3. [pyqt4](https://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.11.4/)
-4. qt4reactor
-5. twisted
+You will also need to install the necessary python dependencies:
+1. numpy
+2. Future
+3. Requests
+4. pyQt5
+5. Twisted
