@@ -84,5 +84,7 @@ You will also need to install the necessary python dependencies:
 5. Twisted
 6. pyparser
 7. pywin32
+8. pyOpenSSL
+9. service_identity
 
 Once this is complete open a command prompt with ipython, and run import labrad. It should compile without errors. Then in a new command prompt run py -m labrad.node. This will start the labrad node from here you can begin running labrad servers and clients. 
