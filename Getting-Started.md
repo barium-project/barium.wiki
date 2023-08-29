@@ -56,7 +56,7 @@ python set_env.py
 
 After check to make sure the variable were properly set. 
  
-
+Also add the PYTHONPATH variable to the user variables, C:\Users\uclab\Code
 ### LabRAD Web Interface
 In order to view and manage connections to the LabRAD manager you use the LabRAD web interface. This is also written in Scala, and is designed to work with Google Chrome. Currently, there is a know [issue](https://github.com/labrad/scalabrad-web/issues/331), where Chrome versions 80.0 and greater do not properly display the manager interface. To get around this download Chromium Version 79.0.3945.0 (Developer Build) (64-bit) and use this to access the web interface.
 
@@ -86,5 +86,6 @@ You will also need to install the necessary python dependencies:
 7. pywin32
 8. pyOpenSSL
 9. service_identity
+10. qt5
 
 Once this is complete open a command prompt with ipython, and run import labrad. It should compile without errors. Then in a new command prompt run py -m labrad.node. This will start the labrad node from here you can begin running labrad servers and clients. 
