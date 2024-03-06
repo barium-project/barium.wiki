@@ -88,4 +88,4 @@ You will also need to install the necessary python dependencies:
 9. service_identity
 10. qt5
 
-Once this is complete open a command prompt with ipython, and run import labrad. It should compile without errors. Then in a new command prompt run py -m labrad.node. This will start the labrad node from here you can begin running labrad servers and clients. 
+Once this is complete open a command prompt with ipython, and run import labrad. It should compile without errors. Then in a new command prompt run py -m labrad.node. This will start the labrad node from here you can begin running labrad servers and clients. Note if import labrad is not working makesure the labrad file is in Code file.
