@@ -21,7 +21,7 @@ If the "JAVA_HOME" environment variable could not be set correctly, you will get
 'C:\Program' is not recognized as an internal or external command,
 operable program or batch file.
 ```
-To fix the error, create a new SYSTEM environment variable called "JAVA_HOME", and set the value to the installation folder:
+To fix the error, create a new SYSTEM environment variable called "JAVA_HOME", and set the value to the installation folder: (note it may be in a different folder or named with a different version so check after the installation of java)
 
 ```
 C:\Program Files (x86)\Java\jre1.8.0_251
@@ -58,7 +58,7 @@ After check to make sure the variable were properly set.
  
 Also add the PYTHONPATH variable to the user variables, C:\Users\uclab\Code
 ### LabRAD Web Interface
-In order to view and manage connections to the LabRAD manager you use the LabRAD web interface. This is also written in Scala, and is designed to work with Google Chrome. Currently, there is a know [issue](https://github.com/labrad/scalabrad-web/issues/331), where Chrome versions 80.0 and greater do not properly display the manager interface. To get around this download Chromium Version 79.0.3945.0 (Developer Build) (64-bit) and use this to access the web interface.
+In order to view and manage connections to the LabRAD manager you use the LabRAD web interface. This is also written in Scala, and is designed to work with Google Chrome. Currently, there is a know [issue](https://github.com/labrad/scalabrad-web/issues/331), where Chrome versions 80.0 and greater do not properly display the manager interface. To get around this download Chromium Version 79.0.3945.0 (Developer Build) (64-bit) and use this to access the web interface.[download](https://vikyd.github.io/download-chromium-history-version/#/)
 
 Use a Windows File Explorer and navigate to the "Code\scalabrad-web-server-2.0.6\bin" folder. Double click on the "labrad-web.bat" file to start the webserver. A terminal window should open and you should see the line:
 
